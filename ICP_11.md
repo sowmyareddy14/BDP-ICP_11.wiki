@@ -5,13 +5,13 @@ This ICP is about Apache Spark Streaming
 
 **Spark Streaming using Log File Generator** :
 
-1. Taken a text file called lorem.txt to generate log files.
+1. A text file is taken named lorem.txt to generate the log files.
 
-1. Ran the file file.py which generated log files.
+1. file.py file is executed which generated the log files.
 
 ![](https://github.com/sowmyareddy14/BDP-ICP_11/blob/master/Documentation/1-1.png)
 
-4. Simultaneously ran the file streaming.py which takes the generated log files and split the each line with delmiter space then map with each word which got by splitting with space with the key 1.
+4. At the same time streaming.py file is executed which takes the generated log files and splits each line with delimiter space then maps with each word which got by splitting with space with the key 1.
 
 Assume if the line is "Hi Hello Hi" the map method will make it (Hi,1) (Hello,1) (Hi,1)
 
